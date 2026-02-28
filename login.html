@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log In | Bedford Lounge</title>
+  <link rel="stylesheet" href="BFLstyle.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <nav class="top-nav">
+    <div class="left">
+      <button id="menuBtn">☰</button>
+    </div>
+    <div class="right">
+      <button id="searchBtn" class="search" type="button" aria-label="Open search" aria-expanded="false">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        Search
+      </button>
+      <div id="searchPanel" class="search-panel hidden">
+        <label for="searchInput" class="sr-only">Search mocktails</label>
+        <input id="searchInput" type="text" placeholder="Search mocktails..." />
+      </div>
+      <span class="icon" aria-label="Cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+        Cart
+      </span>
+    </div>
+  </nav>
+
+  <aside id="sideMenu">
+    <ul>
+      <li><a href="Bedford Lounge Final.html">Home</a></li>
+      <li><a href="Bedford Lounge Final.html">Shop</a></li>
+      <li><a href="Bedford Lounge Final.html">Promos</a></li>
+      <li><a href="Bedford Lounge Final.html">Events</a></li>
+      <li><a href="Bedford Lounge Final.html">News</a></li>
+      <li><a href="Bedford Lounge Final.html">Bar Location</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </aside>
+
+  <main class="login-page">
+    <h1>Log In</h1>
+    <form class="login-form" novalidate>
+      <label for="loginEmail">Email Address</label>
+      <input id="loginEmail" type="email" placeholder="you@example.com" required />
+
+      <label for="loginPassword">Password</label>
+      <input id="loginPassword" type="password" placeholder="Your password" required />
+
+      <button type="submit">Log In</button>
+    </form>
+    <p id="loginError" class="account-alert hidden">Invalid email or password.</p>
+    <p class="login-signup-note">
+      Don't have an account?
+      <a href="signup.html">Sign Up</a> for free
+    </p>
+    <p><a class="page-back-btn" href="Bedford Lounge Final.html">← Back</a></p>
+  </main>
+  <script src="topbar.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>
